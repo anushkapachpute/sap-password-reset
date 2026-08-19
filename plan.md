@@ -1386,6 +1386,8 @@ See `PROJECT_PLAN.md` for the detailed implementation checklist.
 uvicorn app.sap.mock_sap:app --host 127.0.0.1 --port 8000
 python -m app.console
 
+uvicorn app.web:app --host 127.0.0.1 --port 8001 --reload
+
 U1001
 U1003
 U2378

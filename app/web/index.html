@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#10252b" />
+    <title>SAP Access Desk</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <span class="brand-mark">S</span>
+          <span>SAP <strong>Access Desk</strong></span>
+        </div>
+        <div class="sidebar-copy">
+          <p class="eyebrow">Internal operations</p>
+          <h1>Reset access<br /><em>without the wait.</em></h1>
+          <p class="muted">A guided service for verified SAP password recovery.</p>
+        </div>
+        <div class="workflow">
+          <p class="eyebrow">Workflow</p>
+          <div class="workflow-step active"><span>01</span><div><strong>Identify</strong><small>Confirm employee record</small></div></div>
+          <div class="workflow-step"><span>02</span><div><strong>Reset</strong><small>Issue a temporary password</small></div></div>
+          <div class="workflow-step"><span>03</span><div><strong>Notify</strong><small>Record the handoff securely</small></div></div>
+        </div>
+        <div class="sidebar-footer"><span class="status-dot"></span> Local POC environment <span class="version">v1.0</span></div>
+      </aside>
+
+      <section class="chat-panel">
+        <header class="chat-header">
+          <div class="agent-avatar">A</div>
+          <div><p class="eyebrow">Access assistant</p><h2>How can I help?</h2></div>
+          <div class="header-status"><span class="status-dot"></span> Online</div>
+        </header>
+
+        <div class="messages" id="messages" aria-live="polite">
+          <div class="message-row assistant-row">
+            <div class="message-avatar">A</div>
+            <div class="message assistant-message"><p>Hi, I can help reset an SAP password. Send me the employee ID to get started.</p><time>Now</time></div>
+          </div>
+        </div>
+
+        <div class="suggestions" id="suggestions"></div>
+        <form class="composer" id="chat-form">
+          <label for="employee-id" class="sr-only">Employee ID</label>
+          <input id="employee-id" name="employee_id" autocomplete="off" placeholder="Enter employee ID, e.g. U1001" maxlength="32" required />
+          <button class="send-button" type="submit" aria-label="Send employee ID"><span>Send request</span><span class="arrow">↗</span></button>
+        </form>
+        <p class="composer-note">Requests are processed through the local reset workflow.</p>
+      </section>
+    </main>
+    <script src="/static/app.js"></script>
+  </body>
+</html>
