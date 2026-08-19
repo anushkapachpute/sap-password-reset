@@ -1,0 +1,11 @@
+{"timestamp": "2026-08-18T18:54:18.697765+00:00", "event_type": "PASSWORD_RESET", "employee_id": "U9999", "status": "REJECTED", "details": "User not found"}
+{"timestamp": "2026-08-18T18:54:18.704284+00:00", "event_type": "PASSWORD_RESET", "employee_id": "U1003", "status": "REJECTED", "details": "User is inactive"}
+{"timestamp": "2026-08-18T18:54:18.705832+00:00", "event_type": "PASSWORD_RESET", "employee_id": "U1003", "status": "REJECTED", "details": "User is inactive"}
+{"timestamp": "2026-08-18T18:55:06.584750+00:00", "event_type": "PASSWORD_RESET", "employee_id": "U1001", "status": "SUCCESS", "details": "Password reset completed successfully"}
+{"timestamp": "2026-08-18T18:57:21.703895+00:00", "event_type": "PASSWORD_RESET", "employee_id": "U1001", "status": "SUCCESS", "details": "Password reset completed successfully"}
+{"timestamp": "2026-08-18T18:57:59.690505+00:00", "event_type": "PASSWORD_RESET", "employee_id": "U9999", "status": "REJECTED", "details": "User not found"}
+{"timestamp": "2026-08-18T19:04:11.517029+00:00", "event_type": "PASSWORD_RESET", "employee_id": "U7777", "status": "REJECTED", "details": "User not found"}
+{"timestamp": "2026-08-18T19:04:56.900764+00:00", "event_type": "PASSWORD_RESET", "employee_id": "U1001", "status": "SUCCESS", "details": "Password reset completed successfully"}
+{"timestamp": "2026-08-19T01:44:01.653913+00:00", "event_type": "PASSWORD_RESET", "employee_id": "2345", "status": "REJECTED", "details": "User not found"}
+{"timestamp": "2026-08-19T01:54:40.159925+00:00", "event_type": "PASSWORD_RESET", "employee_id": "U1001", "status": "FAILED", "details": "Mock SAP unavailable: [WinError 10061] No connection could be made because the target machine actively refused it"}
+{"timestamp": "2026-08-19T02:00:02.757613+00:00", "event_type": "PASSWORD_RESET", "employee_id": "U1001", "status": "SUCCESS", "details": "Password reset completed successfully"}

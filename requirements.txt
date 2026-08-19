@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+mcp
+python-dotenv
+httpx
+pytest
+fastmcp 
